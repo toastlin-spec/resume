@@ -178,8 +178,6 @@
       "d": "輸入化學品與數量，對照台灣 16 部法規列出適用義務與管制量倍數，可匯出 Excel。",
       "url": "https://toastlin-spec.github.io/chem-reg-tool/",
       "shot": "img/work/chemlaw.webp",
-      "shotNeed": "輸入化學品後列出適用法規的結果畫面",
-      "mask": "若輸入的是公司實際使用的化學品清單，請改用一般化學品示範",
       "shotType": "laptop",
       "shotW": 960,
       "shotH": 502
@@ -189,8 +187,6 @@
       "d": "檢核表 A／B／C、重大潛在危害區域判定、HAZOP 工作表與改善建議追蹤。",
       "url": "https://toastlin-spec.github.io/hazop-app/",
       "shot": "img/work/hazop.webp",
-      "shotNeed": "HAZOP 工作表或改善建議追蹤畫面",
-      "mask": "公司名稱、製程名稱、設備編號",
       "shotType": "laptop",
       "shotW": 960,
       "shotH": 398
@@ -200,8 +196,6 @@
       "d": "承攬商入廠與施工安全管理。",
       "url": "https://lin-safety.netlify.app/",
       "shot": "img/work/contractor.webp",
-      "shotNeed": "承攬商入廠或施工安全清單畫面",
-      "mask": "承攬商公司名稱、人員姓名、電話",
       "shotType": "laptop",
       "shotW": 880,
       "shotH": 605
@@ -211,8 +205,6 @@
       "d": "申訴處理步驟與流程指引，可安裝到手機。",
       "url": "https://toastlin-spec.github.io/bullying-complaint-flow/",
       "shot": "img/work/bullying.webp",
-      "shotNeed": "流程步驟主畫面",
-      "mask": "沒有個資，直接截圖即可",
       "shotType": "laptop",
       "shotW": 720,
       "shotH": 650
@@ -222,8 +214,6 @@
       "d": "多站排班：營業時間、班別、人數與員工設定，可安裝、離線使用。",
       "url": "https://toastlin-spec.github.io/gas-roster/",
       "shot": "img/work/roster.webp",
-      "shotNeed": "排班表畫面",
-      "mask": "員工姓名請改成代號（例如 A、B、C）",
       "shotType": "laptop",
       "shotW": 960,
       "shotH": 419
@@ -233,8 +223,6 @@
       "d": "71 站手機自主檢查與 SL-H015 季查核：即時計分、拍照上傳、異常追蹤、匯出 Excel 查核表。",
       "demo": true,
       "shot": "img/work/inspect.webp",
-      "shotNeed": "查核計分或異常追蹤畫面",
-      "mask": "站名、人員姓名、照片中的車牌與人臉",
       "shotType": "phone",
       "shotW": 540,
       "shotH": 936
@@ -244,8 +232,6 @@
       "d": "自動排出車時間軸，檢查做六休一與休息 11 小時等規則，產生進廠車輛表。",
       "demo": true,
       "shot": "img/work/dispatch.webp",
-      "shotNeed": "出車時間軸畫面",
-      "mask": "司機姓名、車牌、客戶與油庫名稱",
       "shotType": "laptop",
       "shotW": 880,
       "shotH": 672
@@ -255,8 +241,6 @@
       "d": "油運、貨櫃司機用：事故應變步驟、SDS、緊急電話，離線可用。",
       "demo": true,
       "shot": "img/work/emergency.webp",
-      "shotNeed": "事故應變步驟畫面",
-      "mask": "公司內部聯絡人姓名與手機（119 等公開電話可保留）",
       "shotType": "laptop",
       "shotW": 880,
       "shotH": 680
@@ -266,8 +250,6 @@
       "d": "依案件類型列出勞保、雇主、福委會、團保適用給付並估算金額，資料加密存在本機。",
       "demo": true,
       "shot": "img/work/injury.webp",
-      "shotNeed": "給付估算結果畫面",
-      "mask": "請用假案例；員工姓名、身分證字號、真實金額都不要出現",
       "shotType": "laptop",
       "shotW": 880,
       "shotH": 708
@@ -277,8 +259,6 @@
       "d": "地圖搜尋站點周邊潛在客戶、排拜訪路線，AI 協助產生開發單。",
       "demo": true,
       "shot": "img/work/bizdev.webp",
-      "shotNeed": "地圖搜尋或拜訪路線畫面",
-      "mask": "潛在客戶名稱、聯絡人、電話",
       "shotType": "laptop",
       "shotW": 960,
       "shotH": 468
@@ -525,10 +505,6 @@
     "懂法規",
     "會寫程式"
   ],
-  "headlineAlt": [
-    "把職安法規，變成現場做得到的流程，再寫成手機 App。",
-    "近 20 年化工現場經驗，讓工安從文件走進每一道製程。"
-  ],
   "status": {
     "show": true,
     "text": "目前開放新機會：職安衛管理師／工安主管・彰化、台中、南投"
@@ -573,21 +549,6 @@
         "後來把評估方法整理成 HAZOP 工作表 App，改善建議可追蹤"
       ],
       "work": "製程安全評估（HAZOP）",
-      "metricsTodo": [
-        {
-          "l": "完成評估的製程或設備數",
-          "before": null,
-          "after": null,
-          "u": "項",
-          "single": true
-        },
-        {
-          "l": "改善建議完成率",
-          "before": null,
-          "after": null,
-          "u": "%"
-        }
-      ],
       "metrics": []
     },
     {
@@ -602,21 +563,6 @@
         "邀請中檢所、消防局、衛生所到廠合辦講習"
       ],
       "work": null,
-      "metricsTodo": [
-        {
-          "l": "任內職災件數（每年）",
-          "before": null,
-          "after": null,
-          "u": "件"
-        },
-        {
-          "l": "累計受訓人次",
-          "before": null,
-          "after": null,
-          "u": "人次",
-          "single": true
-        }
-      ],
       "metrics": []
     }
   ],
