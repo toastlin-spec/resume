@@ -1,0 +1,63 @@
+@page{size:A4;margin:14mm 14mm 16mm}
+:root{color-scheme:light}
+body{background:#fff!important;color:#000!important;font-size:10.5pt;line-height:1.55}
+.top,.actions,.note,#install,.ios-hint,.tabs,.mail button,.years,.job .tog,.foot .small,.card .go::after{display:none!important}
+.band{padding:0 0 10pt!important;background:#fff!important;color:#000!important}
+h2{font-size:15pt;margin:10pt 0 6pt;border-bottom:1.5pt solid #000;padding-bottom:2pt}
+h1{font-size:28pt;margin-bottom:6pt}
+.hero{grid-template-columns:1fr 32mm!important;gap:8mm}
+.hero-photo{width:32mm!important;grid-row:auto!important;justify-self:end!important}
+.plate{display:none}
+.figures{grid-template-columns:repeat(4,1fr)!important;border-top:1pt solid #000}
+.figures b{font-size:20pt}
+.figures li{border-bottom:0!important}
+.about{grid-template-columns:1fr 60mm!important}
+.seek{background:#f2f2f2!important}
+.skills{grid-template-columns:repeat(3,1fr)!important;border:0;background:none;gap:4pt 10mm}
+.skill{padding:2pt 0}
+.job{break-inside:avoid}
+.job summary{padding:6pt 0;grid-template-columns:32mm 1fr!important}
+.job ul{padding-left:36mm!important;margin-bottom:6pt}
+.cards{grid-template-columns:repeat(2,1fr)!important;gap:4pt 10mm}
+.card{border:0;padding:3pt 0;break-inside:avoid}
+.card .go{text-decoration:none;font-size:9pt;color:#333}
+.certs{grid-template-columns:repeat(2,1fr)!important;gap:0 10mm}
+.certs li{display:flex!important;padding:3pt 0}
+.certs .g{display:inline!important;font-size:8.5pt;color:#555;margin-right:4pt}
+.edu{grid-template-columns:repeat(2,1fr)!important}
+.edu div{border:0;padding:0}
+.contact{background:#fff!important;color:#000!important}
+#mail-box{display:inline!important}
+#mail-link{font-size:12pt;text-decoration:none}
+a{text-decoration:none}
+section{break-inside:auto}
+h2{break-after:avoid}
+/* v3 */
+.hazard,.sec-head::after,.sec-head .ico,.draft,.status .dot,.case .more,.other summary::after{display:none!important}
+.hero{background:none!important}
+.sec-head{margin:10pt 0 6pt;gap:6pt;border-bottom:1.5pt solid #000;padding-bottom:2pt}
+.sec-head h2{border:0;margin:0;padding:0}
+.sec-no{background:none!important;color:#000!important;padding:0;font-size:11pt}
+.pitch{font-size:15pt;margin-bottom:4pt}
+.pitch mark{background:none;font-weight:700}
+.status{border:0;padding:0;font-size:9.5pt}
+.reveal{opacity:1!important;transform:none!important}
+.cases{grid-template-columns:repeat(3,1fr)!important;gap:4mm}
+.case{border:.8pt solid #000;break-inside:avoid}
+.case-top{background:#fff!important;color:#000!important;padding:5pt 6pt;border-bottom:.8pt solid #000}
+.case-k{background:none!important;padding:0;font-size:8pt}
+.case-top h3{font-size:10.5pt}
+.case-body{padding:5pt 6pt;gap:4pt}
+.case-body p,.case-body ul{font-size:9pt}
+.metric .vals{font-size:12pt}
+.todo{border:0;padding:0;background:none;color:#000}
+.todo::before{content:"（"}.todo::after{content:"）"}
+.fit-row{grid-template-columns:55mm 1fr!important;padding:3pt 0;break-inside:avoid}
+.fit-need{font-size:10pt}
+.chip{min-height:0;border:0;background:none;padding:0 6pt 0 0;font-size:9pt}
+.chip::before{display:none}
+.other{border:0;background:none;margin-top:6pt}
+.other summary{padding:0 0 3pt}
+.other .certs{padding:0}
+/* v7 */
+.tl,.cmap{display:none!important}

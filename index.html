@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" class="nojs">
+<head>
+<meta charset="utf-8">
+<title>林佳賢 履歷</title>
+<meta name="claude:search" content="職業安全衛生管理師的個人履歷網頁，可安裝到手機主畫面、離線閱讀。白底黑字配混凝土灰與安全黃，含經歷時間軸、核心能力、作品連結、可篩選的證照牆與聯絡 Email。類似線上作品集或個人簡歷網站。">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="林佳賢｜職業安全衛生管理師，近 20 年化工製造業職安衛經驗。">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1a19" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="佳賢履歷">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
+    <symbol id="i-helmet" viewBox="0 0 24 24"><path d="M2.5 18h19M4.5 18v-2.5a7.5 7.5 0 0 1 15 0V18M9.5 8.6V5.5h5v3.1M12 5.5V10"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><rect x="5" y="4.5" width="14" height="16.5" rx="2"/><path d="M9 4.5V3h6v1.5M8.8 13l2.3 2.3 4.4-4.6"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4.2 4.2 0 0 0-5.6 5.3L3.5 17.2l3.3 3.3 5.6-5.6a4.2 4.2 0 0 0 5.3-5.6l-2.6 2.6-2.5-.6-.6-2.5z"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M2.5 20.5h19M3.5 20.5V11l5 3v-3l5 3v-3l5 3V4h2.5v16.5M7 17.5h2M12 17.5h2M17 17.5h1"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.2"/><path d="M10.5 18.5h3M9.5 8.5l2 2 3.5-3.5"/></symbol>
+    <symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="M8.8 13.5 7.5 21.5l4.5-2.3 4.5 2.3-1.3-8M10 9l1.4 1.4L14.2 7.6"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M1.5 9 12 4l10.5 5L12 14zM6 11.2V16c3.2 2.2 8.8 2.2 12 0v-4.8M22.5 9v5.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3 22 20.5H2zM12 10v5M12 17.6v.1"/></symbol>
+  </defs>
+</svg>
+<header class="top">
+  <a class="brand" href="#top">林佳賢</a>
+  <nav class="scroll" aria-label="頁面章節">
+    <a href="#cases">成果</a><a href="#about">關於我</a><a href="#fit">為什麼適合</a><a href="#skills">能力</a><a href="#exp">經歷</a><a href="#work">作品</a><a href="#certs">證照</a><a href="#edu">學歷</a><a href="#contact">聯絡</a>
+  </nav>
+  <button id="install" class="btn ghost" hidden>安裝</button>
+</header>
+
+<main id="top">
+  <section class="hero band">
+    <div class="hero-text">
+      <div class="hero-top">
+        <p class="role" id="h-title">職業安全衛生管理師</p>
+        <p class="status" id="h-status" hidden><span class="dot" aria-hidden="true"></span><span id="h-status-t"></span></p>
+      </div>
+      <h1 id="h-name">林佳賢</h1>
+      <p class="pitch" id="h-pitch"></p>
+      <p class="tagline" id="h-tagline"></p>
+      <p class="now" id="h-now"></p>
+      <div class="actions">
+        <a class="btn" href="#contact">聯絡我</a>
+        <a class="btn ghost" href="#cases">看代表成果</a>
+        <button class="btn ghost" id="print">列印／存 PDF</button>
+      </div>
+      <p class="note" id="print-note" hidden>這個預覽畫面不能列印。上線後的網址按這個鈕，就能選「儲存為 PDF」。</p>
+    </div>
+    <figure class="hero-photo">
+      <span class="plate" aria-hidden="true"></span>
+      <img src="img/photo.webp" alt="林佳賢的大頭照" width="480" height="650">
+    </figure>
+    <ul class="figures" id="figures"></ul>
+  </section>
+
+  <div class="hazard" aria-hidden="true"></div>
+
+  <section class="band" id="cases">
+    <div class="sec-head"><span class="sec-no">01</span><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg><h2>代表成果</h2></div>
+    <p class="lead">三件最能說明我怎麼做事的工作：遇到什麼問題、我怎麼做、結果如何。</p>
+    <p class="draft" id="cases-draft" hidden><svg class="ico" aria-hidden="true"><use href="#i-warn"/></svg><span>預覽草稿：黃色虛線框是要補上的真實數字，補齊前不會上線。</span></p>
+    <div class="cases" id="case-list"></div>
+  </section>
+
+  <section class="band alt" id="about">
+    <div class="sec-head"><span class="sec-no">02</span><svg class="ico" aria-hidden="true"><use href="#i-helmet"/></svg><h2>關於我</h2></div>
+    <div class="about">
+      <div id="about-text"></div>
+      <aside class="seek">
+        <h3>想找的工作</h3>
+        <dl id="seek"></dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="band" id="fit">
+    <div class="sec-head"><span class="sec-no">03</span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><h2>為什麼適合化工廠工安主管</h2></div>
+    <p class="lead" id="fit-lead"></p>
+    <div class="fit" id="fit-list"></div>
+  </section>
+
+  <section class="band alt" id="skills">
+    <div class="sec-head"><span class="sec-no">04</span><svg class="ico" aria-hidden="true"><use href="#i-wrench"/></svg><h2>核心能力</h2></div>
+    <div class="skills" id="skill-list"></div>
+  </section>
+
+  <section class="band" id="exp">
+    <div class="sec-head"><span class="sec-no">05</span><svg class="ico" aria-hidden="true"><use href="#i-factory"/></svg><h2>工作經歷</h2></div>
+    <p class="lead">上排是各段工作，依產業上色；下排每一點是一張技術士證，放在取得的年份。點任一段或任一個點，看細節。</p>
+    <div class="tl" id="tl">
+      <div class="tl-scroll scroll"><div class="tl-inner" id="tl-inner"></div></div>
+      <div class="tl-legend" id="tl-legend"></div>
+      <p class="tl-info" id="tl-info" aria-live="polite"></p>
+    </div>
+    <div id="exp-list"></div>
+  </section>
+
+  <section class="band alt" id="work">
+    <div class="sec-head"><span class="sec-no">06</span><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><h2>自己開發的職安數位工具</h2></div>
+    <p class="lead">把稽核、追蹤和法規查詢做成手機就能用的工具。可點開的連結都能直接試用，需要登入的系統可於面談時現場展示。</p>
+    <p class="draft" id="work-draft" hidden><svg class="ico" aria-hidden="true"><use href="#i-warn"/></svg><span>預覽草稿：手機框裡目前是示意畫面，收到截圖後會換成實際畫面。</span></p>
+    <div class="cards" id="work-list"></div>
+  </section>
+
+  <section class="band" id="certs">
+    <div class="sec-head"><span class="sec-no">07</span><svg class="ico" aria-hidden="true"><use href="#i-badge"/></svg><h2>證照與資格</h2></div>
+    <p class="lead" id="cert-sum"></p>
+    <div class="cmap" id="cmap">
+      <div class="cmap-legend"><span><i class="sq t"></i>技術士證</span><span><i class="sq"></i>專責、管理與操作資格</span><span class="small">點一列，下方清單切到那一類</span></div>
+      <div id="cmap-rows"></div>
+      <p class="tl-info" id="cmap-info" aria-live="polite"></p>
+    </div>
+    <div class="tabs scroll" id="cert-tabs" role="tablist" aria-label="證照分類"></div>
+    <ul class="certs" id="cert-list"></ul>
+    <div id="cert-other"></div>
+  </section>
+
+  <section class="band alt" id="edu">
+    <div class="sec-head"><span class="sec-no">08</span><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg><h2>學歷與語言</h2></div>
+    <div class="edu" id="edu-list"></div>
+  </section>
+
+  <div class="hazard" aria-hidden="true"></div>
+  <section class="band contact" id="contact">
+    <div class="sec-head"><span class="sec-no">09</span><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><h2>聯絡我</h2></div>
+    <p class="lead">歡迎來信洽詢職缺或面談時間。</p>
+    <div class="mail">
+      <button class="btn" id="mail-show">顯示 Email</button>
+      <span id="mail-box" hidden>
+        <a id="mail-link" href="#"></a>
+        <button class="btn ghost" id="mail-copy">複製</button>
+      </span>
+    </div>
+  </section>
+</main>
+
+<footer class="band foot">
+  <p>林佳賢｜職業安全衛生管理師｜<span id="loc">彰化縣</span></p>
+  <p class="small">本頁可加入手機主畫面，沒有網路也能開啟。</p>
+</footer>
+
+<div class="ios-hint" id="ios-hint" hidden>
+  <p>在 iPhone／iPad 上，點 Safari 的「分享」，再選「加入主畫面」，就能像 App 一樣開啟。</p>
+  <button class="btn ghost" id="ios-close">知道了</button>
+</div>
+
+<script src="js/app.js"></script>
+<script src="js/pwa.js"></script>
+</body>
+</html>
