@@ -1,5 +1,5 @@
 // 改內容時把版本號加 1，舊快取會自動清掉
-const VERSION = "resume-v11";
+const VERSION = "resume-v12";
 const SHELL = [
   "./", "index.html", "css/style.css", "css/print.css", "js/app.js", "js/pwa.js",
   "data/resume.json", "img/photo.webp", "manifest.webmanifest",
