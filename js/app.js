@@ -23,7 +23,7 @@
 
     $("#figures").innerHTML = d.figures.map(f => {
       const m = String(f.n).match(/^(\D*)(\d+)(\D*)$/);
-      const b = m ? `${esc(m[1])}<span class="cnt" data-to="${m[2]}">${m[2]}</span>${esc(m[3])}` : esc(f.n);
+      const b = m ? `${m[1].trim() ? `<small>${esc(m[1].trim())}</small>` : ""}<span class="cnt" data-to="${m[2]}">${m[2]}</span>${m[3].trim() ? `<small>${esc(m[3].trim())}</small>` : ""}` : esc(f.n);
       return `<li class="reveal"><b>${b}</b><i>${esc(f.u)}</i><span>${esc(f.l)}</span></li>`;
     }).join("");
 
@@ -85,7 +85,7 @@
     const early = certsY.filter(c => c.y < start);
     const ticks = [2005, 2010, 2015, 2020, 2025].filter(y => y <= nowY);
     $("#tl-inner").innerHTML = `
-      <div class="tl-labels">${segs.filter(s => s.w > 7).map(s => `<span style="left:${pos(s.a)}%">${esc(s.j.short)}</span>`).join("")}</div>
+      <div class="tl-labels">${segs.filter(s => s.w > 7).map(s => `<span style="left:${pos(s.a)}%">${esc(s.j.short)}<em>${esc(s.j.from)}</em><em>– ${esc(s.j.to)}</em></span>`).join("")}</div>
       <div class="tl-bar">${segs.map(s => `<button class="tl-seg s${slot[s.j.cat] ?? 0}${s.i === 0 ? " cur" : ""}" style="left:${pos(s.a)}%;width:${s.w.toFixed(2)}%" data-job="${s.i}" aria-label="${esc(s.j.co)}，${esc(s.j.from)} 到 ${esc(s.j.to)}"></button>`).join("")}</div>
       <div class="tl-axis">${ticks.map(y => `<span style="left:${pos(y)}%">${y}</span>`).join("")}</div>
       <div class="tl-certs">${Object.keys(byYear).map(y => `<button class="tl-yr" style="left:${pos(+y + .5)}%" data-y="${y}" aria-label="${y} 年取得 ${byYear[y].length} 張證照">${byYear[y].map(c => `<i class="${c.other ? "o" : ""}"></i>`).join("")}</button>`).join("")}</div>`;
