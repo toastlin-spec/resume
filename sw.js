@@ -1,5 +1,5 @@
 // 改內容時把版本號加 1，舊快取會自動清掉
-const VERSION = "resume-v13";
+const VERSION = "resume-v14";
 const SHELL = [
   "./", "index.html", "css/style.css", "css/print.css", "js/app.js", "js/pwa.js",
   "data/resume.json", "img/photo.webp", "manifest.webmanifest",
@@ -7,7 +7,8 @@ const SHELL = [
 ];
 
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)));
+  // cache:"reload" 略過瀏覽器 HTTP 快取，確保新版本抓到的是伺服器上的最新檔
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))));
 });
 
 self.addEventListener("activate", e => {
@@ -25,8 +26,15 @@ self.addEventListener("fetch", e => {
   const isFont = url.host === "fonts.googleapis.com" || url.host === "fonts.gstatic.com";
   if (url.origin !== location.origin && !isFont) return;
 
-  if (isData || isFont) {
-    // 先給快取，背景更新
+  if (isData) {
+    // 履歷資料：先抓網路最新版，離線才用快取
+    e.respondWith(caches.open(VERSION).then(c =>
+      fetch(req, { cache: "no-cache" }).then(r => { if (r.ok) c.put(req, r.clone()); return r; })
+        .catch(() => c.match(req, { ignoreSearch: true }))));
+    return;
+  }
+  if (isFont) {
+    // 字型：先給快取，背景更新
     e.respondWith(caches.open(VERSION).then(async c => {
       const hit = await c.match(req);
       const net = fetch(req).then(r => { if (r.ok || r.type === "opaque") c.put(req, r.clone()); return r; }).catch(() => hit);
