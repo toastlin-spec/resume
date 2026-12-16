@@ -1,20 +1,17 @@
 {
   const inFrame = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
   if ("serviceWorker" in navigator && location.protocol === "https:" && !inFrame) {
-    navigator.serviceWorker.register("sw.js").then(reg => {
-      reg.addEventListener("updatefound", () => {
-        const w = reg.installing;
-        w && w.addEventListener("statechange", () => {
-          if (w.state === "installed" && navigator.serviceWorker.controller) {
-            const n = document.createElement("button");
-            n.className = "btn"; n.textContent = "有新版本，點此更新";
-            n.style.cssText = "position:fixed;right:16px;bottom:16px;z-index:10";
-            n.onclick = () => location.reload();
-            document.body.appendChild(n);
-          }
-        });
-      });
-    }).catch(() => {});
+    // 新版 service worker 接手後，提示重新整理以載入新內容
+    const hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!hadController || document.getElementById("sw-update")) return;
+      const n = document.createElement("button");
+      n.id = "sw-update"; n.className = "btn"; n.textContent = "有新版本，點此更新";
+      n.style.cssText = "position:fixed;right:16px;bottom:16px;z-index:10";
+      n.onclick = () => location.reload();
+      document.body.appendChild(n);
+    });
+    navigator.serviceWorker.register("sw.js").catch(() => {});
   }
 
   let deferred = null;

@@ -1,5 +1,5 @@
 // 改內容時把版本號加 1，舊快取會自動清掉
-const VERSION = "resume-v14";
+const VERSION = "resume-v15";
 const SHELL = [
   "./", "index.html", "css/style.css", "css/print.css", "js/app.js", "js/pwa.js",
   "data/resume.json", "img/photo.webp", "manifest.webmanifest",
@@ -8,6 +8,8 @@ const SHELL = [
 
 self.addEventListener("install", e => {
   // cache:"reload" 略過瀏覽器 HTTP 快取，確保新版本抓到的是伺服器上的最新檔
+  // 新版裝好就直接接手，不必等所有分頁關閉
+  self.skipWaiting();
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))));
 });
 
